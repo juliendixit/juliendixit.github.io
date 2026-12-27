@@ -84,6 +84,11 @@ main { padding-bottom: var(--gap); }
 .chips span { padding: 8px 15px; line-height: 1.25; background: var(--paper); border: 1px solid var(--field-line); border-radius: 22px; }
 .chips .on { background: var(--ink); border-color: var(--ink); color: var(--ivory); }
 
+/* Souvenir et matériel */
+.story { max-width: 30em; margin-top: 24px; font: 400 clamp(22px, 2.8vw, 29px)/1.42 var(--serif); text-wrap: pretty; }
+.kit { display: grid; margin: 28px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.kit li { padding: 16px 0; border-bottom: 1px solid var(--line); }
+
 /* Questions */
 .questions { margin-top: 32px; border-top: 1px solid var(--line); }
 .questions details { border-bottom: 1px solid var(--line); }
@@ -95,10 +100,11 @@ main { padding-bottom: var(--gap); }
 
 /* Contact et bas de page */
 .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
-.address { margin-top: 24px; color: var(--ivory-soft); }
+.address { margin-top: 24px; line-height: 2; color: var(--ivory-soft); }
 .address a { color: var(--ivory); text-decoration-color: var(--gold); text-underline-offset: 5px; overflow-wrap: anywhere; }
 .foot { padding-top: 24px; padding-bottom: calc(32px + env(safe-area-inset-bottom)); font-size: 14px; color: var(--ivory-soft); }
 .foot .wrap > * { padding-top: 20px; border-top: 1px solid var(--line-dark); }
+.foot p { max-width: 60em; }
 .foot p + p { margin-top: 12px; }
 
 @media (max-width: 480px) {
@@ -106,10 +112,12 @@ main { padding-bottom: var(--gap); }
 }
 @media (min-width: 720px) {
   .moments { grid-template-columns: 1fr 1fr; gap: 36px 40px; }
+  .who { display: grid; grid-template-columns: 3fr 2fr; gap: 64px; align-items: center; }
   .steps li { grid-template-columns: 72px 260px 1fr; align-items: baseline; }
   .steps p { grid-column: 3; margin-top: 0; }
   .sample-grid { grid-template-columns: 1fr 1fr; gap: 64px; }
   .sample { padding: 32px; }
+  .kit { grid-template-columns: 1fr 1fr; column-gap: 40px; }
 }
 @media (min-width: 1000px) {
   .moments { grid-template-columns: repeat(4, 1fr); gap: 32px; }
